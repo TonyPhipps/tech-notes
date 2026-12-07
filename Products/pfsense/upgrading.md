@@ -1,7 +1,9 @@
 ﻿# Pre-Upgrade Checklist
 
 1. **Clear Package Cache and Check Space:** Command Prompt.
-Run `pkg clean -a -y`, then run `zfs list -o name,used,avail,mountpoint pfSense/ROOT/default/var_cache_pkg` and `zpool list`.
+- Run `pkg clean -a -y`
+- Run `zfs list -o name,used,avail,mountpoint pfSense/ROOT/default/var_cache_pkg`
+- Run `zpool list`
 *Verification:* `zpool list` reports `HEALTH` as `ONLINE` and `AVAIL` / `FREE` space has increased enough for the upgrade payload.
 
 2. **Review Existing Boot Environments**
