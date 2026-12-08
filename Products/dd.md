@@ -126,3 +126,6 @@ sha256sum /dev/sda > /media/backup/windows_non_compressed.img.gz.sha256
 
 Be sure to compare the hashes on both systems immediately after the backup.
 
+See also:
+- https://rescuezilla.com/
+  - https://github.com/rescuezilla/rescuezilla
